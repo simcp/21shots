@@ -1,0 +1,19 @@
+brand: "IM MEN"
+brand_slug: "im-men"
+collection_url: "https://club21.com/collections/im-men"
+base_url: "https://club21.com"
+delay_seconds: 2
+request_timeout_seconds: 30
+max_retries: 5
+max_concurrency: 2
+headless: true
+download_images: true
+save_raw_pages: true
+database_path: "data/catalog.db"
+image_root: "images"
+output_root: "output"
+raw_root: "raw"
+log_root: "logs"
+shopify_image_source: "remote"
+custom_image_base_url: null
+user_agent: "Club21CatalogResearch/1.0 (+public product metadata only)"

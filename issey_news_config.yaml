@@ -1,0 +1,14 @@
+brand: "IM MEN"
+base_url: "https://us.isseymiyake.com"
+tag_url: "https://us.isseymiyake.com/blogs/news/tagged/im-men"
+max_pages: 11
+delay_seconds: 1.5
+timeout_seconds: 30
+max_retries: 5
+database_path: "data/issey_news.db"
+image_root: "images/issey-news/im-men"
+raw_root: "raw/issey-news"
+output_root: "output/issey-news"
+download_images: true
+save_raw_pages: true
+user_agent: "IsseyMiyakeNewsResearch/1.0 (+public editorial archive)"
